@@ -2,7 +2,7 @@
 
 A single-file, browser-based 3D walkthrough of a traditional Kerala house (nalukettu with a central *nadumuttam* courtyard), a village path, a chayakada (tea stall), and the garden around them. Walk around, tap the photo frames, say hello to Ammumma, and let the ambience do the rest.
 
-**File:** `Kerala_House_HD.html` (self-contained; open it in a browser)
+**File:** `(https://nadumuttam-final-v2.vercel.app)` (self-contained; open it in a browser)
 
 ---
 
@@ -58,7 +58,7 @@ From the in-game hint:
 ## How the file is organised
 
 ```
-Kerala_House_HD.html
+nadumuttam-final-v2.vercel.app
 ├── <style>        original UI styles
 ├── <script>       original game (scene, houses, frames, Ammumma, chayakada, music, menu)
 └── <script>       graphics + ambience layer (added at the end)
